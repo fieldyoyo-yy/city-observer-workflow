@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>yoyo｜把数字讲成人话 · 城市观察主理人</title>
+<meta name="description" content="yoyo，合肥。城市观察主理人，把城市与生活数据做成一眼看懂的图和短视频；也写小说。承接对比数据图与PPT数据页定制。">
+<style>
+:root{
+  --paper:#faf8f3; --ink:#0a2540; --mut:#5c6d82; --faint:#8fa0b5;
+  --accent:#a9821f; --line:#0a25401f; --line-soft:#0a254012;
+  --serif:"Noto Serif SC","Songti SC","STSong",serif;
+  --sans:"Noto Sans SC","PingFang SC","Helvetica Neue",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#fff}
+.wrap{max-width:1060px;margin:0 auto;padding:0 6vw}
+header{position:sticky;top:0;background:rgba(250,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.02em}
+.brand em{font-style:normal;color:var(--accent)}
+nav a{margin-left:26px;font-size:14px;color:var(--mut)}
+nav a:hover{color:var(--accent)}
+.hero{padding:118px 0 84px}
+.kicker{font-size:12px;letter-spacing:.34em;color:var(--accent);font-weight:700}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(46px,8.4vw,92px);line-height:1.14;letter-spacing:-.01em;margin:26px 0 30px}
+h1 .a{color:var(--accent)}
+.lede{font-size:clamp(17px,2.2vw,20px);color:var(--mut);max-width:640px;margin:0}
+.actions{margin-top:42px;display:flex;gap:34px;flex-wrap:wrap}
+.actions a{font-weight:700;font-size:15px;padding-bottom:5px;border-bottom:2px solid var(--accent)}
+.actions a.quiet{border-bottom-color:var(--line);color:var(--mut);font-weight:500}
+.actions a:hover{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:84px}
+.stats div{padding:30px 26px 30px 0}
+.stats div+div{border-left:1px solid var(--line-soft);padding-left:26px}
+.stats b{font-family:var(--serif);font-size:clamp(30px,4.6vw,44px);font-weight:700;display:block;line-height:1.1}
+.stats b i{font-style:normal;color:var(--accent)}
+.stats span{font-size:13px;color:var(--faint);letter-spacing:.08em}
+section{padding:92px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:14px}
+.sec-head .no{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.2em}
+h2{font-family:var(--serif);font-size:clamp(28px,4vw,38px);margin:0;font-weight:700}
+.sec-head p{margin:0 0 0 auto;color:var(--faint);font-size:14px;text-align:right}
+.row{display:grid;grid-template-columns:220px 1fr auto;gap:40px;padding:34px 0;border-bottom:1px solid var(--line-soft)}
+.row h3{margin:0;font-size:17px;font-weight:700}
+.row h3 small{display:block;color:var(--faint);font-weight:400;font-size:13px;margin-top:4px;letter-spacing:.06em}
+.row p{margin:0;color:var(--mut);max-width:620px}
+.row p b{color:var(--ink)}
+.tags{margin-top:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 14px;font-size:13px;color:var(--mut);margin:0 8px 8px 0}
+.price{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--accent);white-space:nowrap}
+.work{display:grid;grid-template-columns:150px 1fr auto;gap:36px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--line-soft)}
+.work .fig{font-family:var(--serif);font-size:27px;font-weight:700;color:var(--accent)}
+.work h3{margin:0 0 4px;font-size:17px}
+.work p{margin:0;color:var(--mut);font-size:15px}
+.work .kind{font-size:12px;color:var(--faint);letter-spacing:.14em;white-space:nowrap}
+.contact{padding:110px 0 96px}
+.contact .big{font-family:var(--serif);font-size:clamp(30px,5.4vw,54px);font-weight:700;line-height:1.3;margin:22px 0 26px}
+.contact .big a{color:var(--accent);border-bottom:2px solid var(--accent)}
+.contact p{color:var(--mut);max-width:600px}
+.contact .links{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;border-top:1px solid var(--line)}
+.contact .links div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line-soft)}
+.contact .links span{display:block;font-size:12px;letter-spacing:.2em;color:var(--faint);margin-bottom:4px}
+.contact .links a{font-weight:700}
+.contact .links a:hover{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--faint);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:720px){
+  nav{display:none}
+  .hero{padding:72px 0 56px}
+  .stats{grid-template-columns:1fr;margin-top:56px}
+  .stats div{padding:20px 0}
+  .stats div+div{border-left:none;border-top:1px solid var(--line-soft);padding-left:0}
+  .row{grid-template-columns:1fr;gap:10px}
+  .work{grid-template-columns:1fr;gap:6px}
+  .sec-head p{display:none}
+  section{padding-top:64px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">yoyo <em>·</em> 城观 City Insight</div>
+  <nav><a href="#about">关于我</a><a href="#ability">能力</a><a href="#service">能做的事</a><a href="#works">作品</a><a href="#contact">联系</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="kicker">合肥 · 数据 · 城市 · 故事</div>
+    <h1>把数字，<br>讲成<span class="a">人话</span>。</h1>
+    <p class="lede">我是 yoyo，药学出身，半路转做数据内容。主理抖音「城市观察」：城市排名、区域对比、趣味生活数据——核实口径、注明来源，做成一眼看懂的图和一分钟短视频。业余写小说，长篇已完本。</p>
+    <div class="actions">
+      <a href="#service">找我做数据图</a>
+      <a class="quiet" href="https://fieldyoyo-yy.github.io/city-observer-workflow/">城市观察站 →</a>
+    </div>
+    <div class="stats">
+      <div><b>20<i>+</i> 条</b><span>数据短视频已发布</span></div>
+      <div><b>64 万字</b><span>长篇小说完本 · 280 章</span></div>
+      <div><b>¥99<i> 起</i></b><span>对比数据图 / PPT 数据页</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="sec-head"><span class="no">01</span><h2>关于我</h2><p>不爱空话，只认结果</p></div>
+    <div class="row"><h3>形象<small>WHO</small></h3>
+      <p>城市观察主理人。藏青配金是我的招牌，「城观 City Insight」是我的个人标识，所有作品都带它。站在合肥，看长三角，也看全国城市怎么竞争。</p></div>
+    <div class="row"><h3>性格<small>HOW</small></h3>
+      <div><p><b>直接、务实、怀疑一切没证据的说法。</b>好处讲清，风险和下行面也讲清；拿不准的数字宁可不发，也不编。</p>
+      <div class="tags"><span class="tag">直接</span><span class="tag">重核实</span><span class="tag">结论先行</span><span class="tag">厌空话</span><span class="tag">说到做到</span></div></div></div>
+    <div class="row"><h3>信条<small>WHY</small></h3>
+      <p>自己能做的自己做。先小步验证，再放大投入；没验证过的说法，一律先打问号。</p></div>
+  </section>
+
+  <section id="ability">
+    <div class="sec-head"><span class="no">02</span><h2>能力水平</h2><p>按已交付的东西说话</p></div>
+    <div class="row"><h3>数据可视化<small>短视频 · 图文</small></h3>
+      <p>城市竞速、名次追逐、生活趣味数据，竖版一分钟内。<b>程序化逐帧渲染，数字精确，不靠 AI 生成画面糊弄。</b></p></div>
+    <div class="row"><h3>数据核查<small>口径 · 来源</small></h3>
+      <p>同口径才对比，来源与年份写在画面上；核不到的数字明确标注或不用。</p></div>
+    <div class="row"><h3>写作<small>长篇 · 文案</small></h3>
+      <p>历史小说《玄算一线》5 卷 280 章完本；标题、发布文案、站队投票一整套钩子设计。</p></div>
+    <div class="row"><h3>全流程交付<small>选题 → 成片</small></h3>
+      <p>选题去重、双角色审查、封面、文案、发布复盘，一条流水线自己跑完。AI 用来提速，判断自己把关。</p></div>
+  </section>
+
+  <section id="service">
+    <div class="sec-head"><span class="no">03</span><h2>我能为你做的事</h2><p>交付即用，注明口径</p></div>
+    <div class="row"><h3>单张对比图<small>PPT 1 页</small></h3>
+      <p>城市、薪资、房价、产品参数、学校、趋势、排名——一个主题讲透，标题文案与口径标注齐全。</p><div class="price">¥99</div></div>
+    <div class="row"><h3>双张 / PPT 3 页<small>对照 · 递进</small></h3>
+      <p>正反对照或递进叙事，含标题文案。</p><div class="price">¥199</div></div>
+    <div class="row"><h3>成套 / PPT 5 页<small>视觉 + 文案</small></h3>
+      <p>成套视觉风格与发布文案，拿去就能发。</p><div class="price">¥299</div></div>
+  </section>
+
+  <section id="works">
+    <div class="sec-head"><span class="no">04</span><h2>代表作</h2><p>更多在抖音「城市观察」</p></div>
+    <div class="work"><div class="fig">106 杯</div><div><h3>上海人一年喝106杯咖啡，全国才28杯</h3><p>门店破万全球第一，浓度榜拉萨却排第一。</p></div><div class="kind">生活数据</div></div>
+    <div class="work"><div class="fig">+62.4%</div><div><h3>全国外资跌2.4%，安徽却涨62.4%</h3><p>合肥一家超百亿，高技术外资占比 68.8%。</p></div><div class="kind">区域大盘</div></div>
+    <div class="work"><div class="fig">27 → 19</div><div><h3>合肥30年名次追逐</h3><p>垫底四个节点，30 年从第 27 爬到第 19。</p></div><div class="kind">城市竞速</div></div>
+    <div class="work"><div class="fig">280 章</div><div><h3>《玄算一线》</h3><p>宋金之际，汴京卦师照劫。5 卷完本。</p></div><div class="kind">长篇小说</div></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="kicker">05 · 联系</div>
+    <div class="big">有题目？<br>发给我，<a href="mailto:fieldyoyo@gmail.com">我回你能不能做</a>。</div>
+    <p>定制数据图、PPT 数据页、选题合作，说明题目和用途，我回你怎么做、多少钱、多久交。</p>
+    <div class="links">
+      <div><span>邮箱</span><a href="mailto:fieldyoyo@gmail.com">fieldyoyo@gmail.com</a></div>
+      <div><span>微信</span><a href="#contact">fieldyooy</a></div>
+      <div><span>GITHUB</span><a href="https://github.com/fieldyoyo-yy">github.com/fieldyoyo-yy</a></div>
+      <div><span>城市观察站</span><a href="https://fieldyoyo-yy.github.io/city-observer-workflow/">City Insight →</a></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>yoyo · 城观 City Insight</span>
+  <span>数据注明来源与口径，核不到的不编 · 回主页更精彩</span>
+</div></footer>
+</body>
+</html>
