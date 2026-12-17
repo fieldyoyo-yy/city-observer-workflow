@@ -7,8 +7,8 @@
 <meta name="description" content="yoyo，合肥。安徽中医药大学药物分析、安徽大学国际经济与贸易；医药行业从业20多年，历任研发实验员、OTC代表、医药代表、商务主管、OTC主管、省区经理，熟悉医药行业；现主理抖音「城市观察」（已发布339条、获赞8.4万+、粉丝6,717，2026年12月口径），做城市GDP排名与城市对比、趣味民生数据，也写小说（历史、玄幻、都市爱情、儿童故事多部）。闲鱼定制数据图已上架，承接对比数据图与PPT数据页定制。">
 <style>
 :root{
-  --paper:#faf8f3; --ink:#0a2540; --mut:#5c6d82; --faint:#66788f;
-  --accent:#a9821f; --line:#0a25401f; --line-soft:#0a254012;
+  --paper:#faf8f3; --ink:#0a2540; --mut:#5c6d82; --faint:#5f7189;
+  --accent:#856613; --line:#0a25401f; --line-soft:#0a254012;
   --serif:"Noto Serif SC","Songti SC","STSong",serif;
   --sans:"Noto Sans SC","PingFang SC","Helvetica Neue",sans-serif;
 }
@@ -16,6 +16,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 ::selection{background:var(--accent);color:#fff}
 .wrap{max-width:1060px;margin:0 auto;padding:0 6vw}
 header{position:sticky;top:0;background:rgba(250,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
@@ -81,7 +82,10 @@ h2{font-family:var(--serif);font-size:clamp(28px,4vw,38px);margin:0;font-weight:
 footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--faint);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:720px){
-  nav{display:none}
+  nav{display:flex;overflow-x:auto;scrollbar-width:none}
+  nav a{margin-left:18px;white-space:nowrap;padding:10px 0}
+  header .wrap{gap:16px}
+  .brand{white-space:nowrap;font-size:16px}
   .hero{padding:64px 0 56px}
   .hero-grid{grid-template-columns:1fr;gap:40px}
   .portrait{max-width:320px}
