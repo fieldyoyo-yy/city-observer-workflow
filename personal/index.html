@@ -100,6 +100,79 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .sec-head p{display:none}
   section{padding-top:64px}
 }
+
+/* ===== 2026-12-18 redesign: navy+gold, 4-section reference ===== */
+:root{--navy:#0a2540;--navy2:#06182c;--gold:#d4af37;--gold-soft:#e8c96a;--cream:#faf8f3}
+body{overflow-x:hidden}
+header{background:rgba(10,37,64,.94);border-bottom:1px solid #d4af3755;color:#fff}
+.brand{color:#fff}.brand em{color:var(--gold)}
+nav a{color:#d7e0ec}nav a:hover{color:var(--gold-soft)}
+.hero{position:relative;width:100vw;margin-left:calc(50% - 50vw);padding:96px max(6vw,calc((100vw - 1060px)/2)) 72px;color:#fff;overflow:hidden;
+ background:radial-gradient(900px 480px at 85% 10%,#d4af3726,transparent 60%),radial-gradient(700px 420px at 8% 90%,#1d4e7a55,transparent 60%),linear-gradient(160deg,#0d2c4d,#0a2540 45%,#06182c)}
+.hero-lines{position:absolute;inset:auto 0 0 0;width:100%;height:46%;opacity:.55;pointer-events:none}
+.hero-grid{position:relative;z-index:1;grid-template-columns:1fr 300px}
+.hero .kicker{color:var(--gold-soft)}
+.hero h1{color:#fff}.hero h1 .a{color:var(--gold)}
+.hero .lede{color:#d7e0ec}
+.hero .actions a{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#0a2540;border:none;border-radius:999px;padding:13px 30px;box-shadow:0 8px 28px #d4af3744}
+.hero .actions a.quiet{background:transparent;color:#fff;border:1px solid #ffffff66;box-shadow:none}
+.hero .actions a:hover{color:#0a2540;filter:brightness(1.06)}
+.hero .actions a.quiet:hover{color:var(--gold-soft);border-color:var(--gold)}
+.portrait img{border:1px solid #d4af3788;border-radius:6px;box-shadow:0 24px 60px #00000066}
+.portrait figcaption{color:#b9c7d8}.portrait figcaption b{color:#fff}
+.hero .stats{position:relative;z-index:1;border-color:#d4af3744}
+.hero .stats div+div{border-left-color:#ffffff22}
+.hero .stats b{color:#fff}.hero .stats b i{color:var(--gold)}
+.hero .stats span{color:#b9c7d8}
+.scroll-hint{position:relative;z-index:1;margin-top:34px;text-align:center;font-size:11px;letter-spacing:.4em;color:#8fa5bd}
+/* works: light editorial cards */
+#works{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#works .sec-head{grid-column:1/-1}
+#works .work{display:block;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:30px 30px 26px;box-shadow:0 14px 36px #0a254014}
+#works .work:nth-child(2){grid-column:1/-1;background:linear-gradient(135deg,#0d2c4d,#0a2540);color:#fff}
+#works .work:nth-child(2) p{color:#d7e0ec}
+#works .fig{font-size:44px;line-height:1.1;margin-bottom:14px}
+#works .kind{display:inline-block;margin-top:16px;border:1px solid var(--line);border-radius:999px;padding:2px 14px}
+#works .work:nth-child(2) .kind{border-color:#d4af3766;color:var(--gold-soft)}
+/* service: dark pricing cards */
+#service{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+#service .sec-head,#service>p,#service>h3{grid-column:1/-1}
+#service .row{display:flex;flex-direction:column;gap:14px;background:linear-gradient(170deg,#0e2f52,#0a2540);color:#fff;border:1px solid #d4af3755;border-radius:14px;padding:28px 26px;box-shadow:0 18px 44px #0a25402b}
+#service .row h3{color:#fff;font-family:var(--serif);font-size:20px}
+#service .row h3 small{color:var(--gold-soft);letter-spacing:.18em}
+#service .row p{color:#c9d6e6;font-size:14.5px;flex:1}
+#service .price{color:var(--gold);font-size:36px}
+#service .row.hot{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 22px 54px #d4af3733}
+.hot-tag{align-self:flex-start;background:var(--gold);color:#0a2540;font-size:12px;font-weight:700;border-radius:999px;padding:2px 14px;letter-spacing:.1em}
+#works .work:nth-child(2) .fig{color:var(--gold)}
+/* novels cards */
+#novels{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#novels .sec-head{grid-column:1/-1}
+#novels .work{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px 28px}
+#novels .fig{font-size:34px;margin-bottom:10px}
+#novels .kind{display:inline-block;margin-top:12px;color:var(--accent)}
+/* contact: dark closing */
+.contact{width:100vw;margin-left:calc(50% - 50vw);margin-top:92px;padding:104px max(6vw,calc((100vw - 1060px)/2)) 92px;color:#fff;
+ background:radial-gradient(800px 420px at 88% 0%,#d4af3722,transparent 60%),linear-gradient(160deg,#0d2c4d,#06182c)}
+.contact .kicker{color:var(--gold-soft)}
+.contact .big{color:#fff;font-size:clamp(40px,6.4vw,68px)}
+.contact .big .g{color:var(--gold)}
+.contact .big a{color:var(--gold-soft);border-bottom-color:var(--gold)}
+.contact p{color:#c9d6e6}
+.contact .links{border-top-color:#d4af3744}
+.contact .links div{border-bottom-color:#ffffff1f}
+.contact .links span{color:#8fa5bd}
+.contact .links a{color:#fff}.contact .links a:hover{color:var(--gold-soft)}
+@media(max-width:900px){#service{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){
+ .hero{padding-top:64px}.hero-grid{grid-template-columns:1fr}
+ #works,#novels,#service{grid-template-columns:1fr}
+ #works .work:nth-child(2){grid-column:auto}
+ .hero .stats div:nth-child(even){border-left:1px solid #ffffff22}
+ .hero .stats div:nth-child(n+3){border-top:1px solid #ffffff22}
+ nav a{padding:10px 0;font-size:13px;margin-left:14px}
+ .brand{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -112,11 +185,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="hero">
     <div class="hero-grid">
       <div>
-        <div class="kicker">合肥 · 数据 · 城市 · 故事</div>
-        <h1>把数字，<br>讲成<span class="a">人话</span>。</h1>
-        <p class="lede">我是 yoyo，药学出身，在医药行业干了多年，半路转做数据内容。主理抖音「城市观察」：城市 GDP 排名与城市对比、趣味民生数据——核实口径、注明来源，做成一眼看懂的图和一分钟短视频。业余写小说：历史长篇已完本，玄幻、都市爱情、儿童故事多部在写。</p>
+        <svg class="hero-lines" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#d4af37" stroke-width="1.4"><path d="M0 290 C300 200 520 310 820 170 S1280 60 1440 90" opacity=".8"/><path d="M0 320 C360 240 640 330 960 200 S1320 110 1440 140" opacity=".45"/><path d="M0 250 C260 160 560 260 860 130 S1240 30 1440 50" opacity=".3"/></g><g fill="#e8c96a"><circle cx="820" cy="170" r="4"/><circle cx="1180" cy="92" r="3"/><circle cx="420" cy="238" r="3"/></g></svg>
+        <div class="kicker">城市观察主理人 · 动态数据比较</div>
+        <h1>洞察城市，<br>观见<span class="a">未来</span>。</h1>
+        <p class="lede">把数字讲成人话——我是 yoyo，药学出身，在医药行业干了多年，半路转做数据内容。主理抖音「城市观察」：城市 GDP 排名与城市对比、趣味民生数据——核实口径、注明来源，做成一眼看懂的图和一分钟短视频。业余写小说：历史长篇已完本，玄幻、都市爱情、儿童故事多部在写。</p>
         <div class="actions">
-          <a href="#service">找我做数据图</a>
+          <a href="#service">开始探索城市数据 →</a>
           <a class="quiet" href="https://fieldyoyo-yy.github.io/city-observer-workflow/">城市观察站 →</a>
         </div>
       </div>
@@ -131,6 +205,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div><b>6,717</b><span>抖音粉丝（2026 年 12 月）</span></div>
       <div><b>¥99<i> 起</i></b><span>动态数据比较定制</span></div>
     </div>
+    <div class="scroll-hint">SCROLL ↓</div>
   </div>
 
   <section id="about">
@@ -162,7 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="row"><h3>数据核查<small>口径 · 来源</small></h3>
       <p>同口径才对比，来源与年份写在画面上；核不到的数字明确标注或不用。</p></div>
     <div class="row"><h3>写作<small>长篇 · 文案</small></h3>
-      <p>小说五部：历史、玄幻、都市爱情、儿童故事，合计逾 90 万字；标题与发布文案一整套设计。</p></div>
+      <p>小说五部：历史、玄幻、都市爱情、儿童故事，合计逾 150 万字；标题与发布文案一整套设计。</p></div>
     <div class="row"><h3>全流程交付<small>选题 → 成片</small></h3>
       <p>选题、核查、成片、封面、文案、发布复盘，一条流水线自己跑完。AI 用来提速，判断自己把关。</p></div>
     <div class="row"><h3>技能与项目<small>工具 · 网站 · 开源</small></h3>
@@ -170,9 +245,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </section>
 
   <section id="service">
-    <div class="sec-head"><span class="no">03</span><h2>我能为你做的事</h2><p>动态数据比较 · 小说 · 软件 · 视觉</p></div>
+    <div class="sec-head"><span class="no">03</span><h2>服务定价</h2><p>动态数据比较 · 小说 · 软件 · 视觉</p></div>
     <p style="margin:-6px 0 18px">商家品牌、企业职场、房产汽车、教育培训、个人自媒体、城市区域、体育娱乐——只要是数据，就能做成动态对比。交付含数据核实与口径标注、三种风格任选（辉光星空／实景／浅色点亮）、标题与发布文案；加急 24 小时 +50%。闲鱼已上架。</p>
-    <div class="row"><h3>双强对决视频<small>30–60 秒竖版</small></h3>
+    <div class="row hot"><span class="hot-tag">★ 热门推荐</span><h3>双强对决视频<small>30–60 秒竖版</small></h3>
       <p>两座城、两个品牌、两个产品数据对打，含标题封面。</p><div class="price">¥199</div></div>
     <div class="row"><h3>排名竞速视频<small>名次追逐</small></h3>
       <p>多城、多品牌、多门店历年名次滚动，看谁反超。</p><div class="price">¥299</div></div>
@@ -206,7 +281,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </section>
 
   <section id="works">
-    <div class="sec-head"><span class="no">04</span><h2>代表作</h2><p>更多在抖音「城市观察」</p></div>
+    <div class="sec-head"><span class="no">04</span><h2>代表作 Selected Works</h2><p>更多在抖音「城市观察」</p></div>
     <div class="work"><div class="fig">217 亿</div><div><h3>合肥南京二产只差 217 亿</h3><p>评论区 1,341 条留言，观众点名要看续集。</p></div><div class="kind">双城对决</div></div>
     <div class="work"><div class="fig">55 亿</div><div><h3>中部第二城要易主了吗</h3><p>郑州长沙只差约 55 亿，310 赞 370 评，站队吵翻。</p></div><div class="kind">位次站队</div></div>
     <div class="work"><div class="fig">前 50</div><div><h3>安徽第二极加速进前 50</h3><p>212 赞 227 评 42 转发，安徽人集体报到。</p></div><div class="kind">区域大盘</div></div>
@@ -215,22 +290,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </section>
 
   <section id="novels">
-    <div class="sec-head"><span class="no">05</span><h2>小说</h2><p>五部 · 逾 90 万字</p></div>
+    <div class="sec-head"><span class="no">05</span><h2>小说</h2><p>五部 · 逾 150 万字</p></div>
     <div class="work"><div class="fig">280 章</div><div><h3>《玄算一线》</h3><p>历史长篇 · 5 卷约 64 万字 · 已完本。</p></div><div class="kind">完本</div></div>
-    <div class="work"><div class="fig">137 章</div><div><h3>《替天收债》</h3><p>玄幻 · 约 22.6 万字 · 大改版完成。</p></div><div class="kind">玄幻</div></div>
-    <div class="work"><div class="fig">36 章</div><div><h3>《心动报价单》</h3><p>都市爱情 · 卷一约 4.7 万字。</p></div><div class="kind">都市爱情</div></div>
+    <div class="work"><div class="fig">353 章</div><div><h3>《替天收债》</h3><p>玄幻 · 约 70.2 万字 · 已完本。</p></div><div class="kind">完本</div></div>
+    <div class="work"><div class="fig">108 章</div><div><h3>《心动报价单》</h3><p>都市爱情 · 三卷约 14.7 万字。</p></div><div class="kind">都市爱情</div></div>
     <div class="work"><div class="fig">32 章</div><div><h3>《修仙界唯一反卷王》</h3><p>轻喜剧修仙 · 约 3.3 万字 · 连载中。</p></div><div class="kind">连载中</div></div>
     <div class="work"><div class="fig">18 章</div><div><h3>《会说话的橡皮擦》</h3><p>儿童校园故事 · 18 章。</p></div><div class="kind">儿童故事</div></div>
   </section>
 
   <section id="contact" class="contact">
     <div class="kicker">06 · 联系</div>
-    <div class="big">有题目？<br>发给我，<a href="mailto:fieldyoyo@gmail.com">我回你能不能做</a>。</div>
+    <div class="big">把数据讲成<br><span class="g">故事</span>。</div>
+    <p style="font-size:17px">有题目？发给我，<a href="mailto:fieldyoyo@gmail.com" style="color:var(--gold-soft);border-bottom:2px solid var(--gold)">我回你能不能做</a>。</p>
     <p>动态数据比较定制、PPT 数据页、选题合作，说明题目和用途，我回你怎么做、多少钱、多久交。</p>
     <div class="links">
       <div><span>邮箱</span><a href="mailto:fieldyoyo@gmail.com">fieldyoyo@gmail.com</a></div>
       <div><span>微信</span><a href="#contact">fieldyooy</a></div>
       <div><span>GITHUB</span><a href="https://github.com/fieldyoyo-yy">github.com/fieldyoyo-yy</a></div>
+      <div><span>所在地</span><a href="#contact">合肥 · 远程协作</a></div>
       <div><span>城市观察站</span><a href="https://fieldyoyo-yy.github.io/city-observer-workflow/">City Insight →</a></div>
     </div>
   </section>
