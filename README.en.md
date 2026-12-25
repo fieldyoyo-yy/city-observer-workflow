@@ -22,7 +22,7 @@ The creator, You Ge （悠哥）, is a Hefei native with a pharmacy background w
 | D. Milestone Moments | Breakthrough moments for Anhui and Hefei | ~15% |
 | Weekend Fun Comparisons | Non-economic, playful city comparisons | Weekends |
 
-Three videos a day on weekdays (07:00 / 11:30 / 17:30), two a day on weekends.
+Three videos a day, every day (07:00 / 11:30 / 17:30), with weekends focused on fun comparisons.
 
 ## Production workflow (11 steps)
 

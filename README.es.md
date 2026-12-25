@@ -22,7 +22,7 @@ El creador, You Ge （悠哥）, es de Hefei, formado en farmacia, y trabajó a�
 | D. Momentos hito | Momentos de avance de Anhui y Hefei | ~15 % |
 | Comparaciones divertidas de fin de semana | Comparaciones urbanas lúdicas, no económicas | Fines de semana |
 
-Tres videos al día entre semana (07:00 / 11:30 / 17:30) y dos al día los fines de semana.
+Tres videos al día todos los días (07:00 / 11:30 / 17:30), con comparaciones divertidas los fines de semana.
 
 ## Flujo de producción (11 pasos)
 

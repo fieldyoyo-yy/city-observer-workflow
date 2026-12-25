@@ -22,7 +22,7 @@ Le créateur, You Ge （悠哥）, originaire de Hefei et formé en pharmacie, a
 | D. Moments charnières | Percées de l'Anhui et de Hefei | ~15 % |
 | Comparaisons ludiques du week-end | Comparaisons de villes non économiques, divertissantes | Week-ends |
 
-Trois vidéos par jour en semaine (07:00 / 11:30 / 17:30), deux par jour le week-end.
+Trois vidéos par jour, tous les jours (07:00 / 11:30 / 17:30), le week-end étant consacré aux comparaisons ludiques.
 
 ## Flux de production (11 étapes)
 

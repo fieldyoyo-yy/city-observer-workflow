@@ -22,7 +22,7 @@ Der Macher, You Ge （悠哥）, stammt aus Hefei, hat Pharmazie studiert und ja
 | D. Meilenstein-Momente | Durchbruchsmomente für Anhui und Hefei | ~15 % |
 | Wochenend-Vergleiche zum Spaß | Nicht-ökonomische, spielerische Stadtvergleiche | Wochenenden |
 
-Drei Videos pro Tag werktags (07:00 / 11:30 / 17:30), zwei pro Tag am Wochenende.
+Drei Videos pro Tag, jeden Tag (07:00 / 11:30 / 17:30), am Wochenende mit Schwerpunkt auf unterhaltsamen Vergleichen.
 
 ## Produktionsablauf (11 Schritte)
 
