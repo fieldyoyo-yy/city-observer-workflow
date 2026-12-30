@@ -47,7 +47,7 @@ Trois vidéos par jour, tous les jours (07:00 / 11:30 / 17:30), le week-end éta
 
 ### Bibliothèque de méthodes visuelles
 - Piliers de lumière sur ciel étoilé éclatant, illumination en mode clair, gabarits deux villes, courses multi-villes, cartes à piliers de lumière, effets d'événement Remotion, zooms de carte animée, tableau blanc en bonhommes bâtons en code pur, scènes lentes de style oriental avec espace négatif.
-- **33 cartes de style** : oriental, apaisement pour enfants, bandes-annonces de romans, styles ludiques et plus, recommandées selon le sujet ; premier usage toujours validé par une image fixe.
+- **37 cartes de style** : oriental, apaisement pour enfants, bandes-annonces de romans, styles ludiques et plus, recommandées selon le sujet ; premier usage toujours validé par une image fixe.
 - Les cartes de Chine incluent toujours Taïwan et Hainan ; les monuments doivent être réels et reconnaissables — les monuments inventés par IA sont interdits.
 
 ### Voix et musique

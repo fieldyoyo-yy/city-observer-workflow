@@ -47,7 +47,7 @@ Tres videos al día todos los días (07:00 / 11:30 / 17:30), con comparaciones d
 
 ### Biblioteca de métodos visuales
 - Pilares de luz sobre cielo estrellado brillante, iluminación en modo claro, plantillas de dos ciudades, carreras multiciudad, mapas de pilares de luz, efectos de evento con Remotion, acercamientos de mapa animado, pizarra de monigotes en código puro y escenas lentas de estilo oriental con espacio negativo.
-- **33 tarjetas de estilo**: oriental, sanación infantil, tráileres de novelas, estilos lúdicos y más, recomendadas según el tema; el primer uso siempre se valida con un fotograma fijo.
+- **37 tarjetas de estilo**: oriental, sanación infantil, tráileres de novelas, estilos lúdicos y más, recomendadas según el tema; el primer uso siempre se valida con un fotograma fijo.
 - Los mapas de China incluyen siempre Taiwán y Hainan; los hitos deben ser reales y reconocibles: los hitos inventados por IA están prohibidos.
 
 ### Voz y música

@@ -47,7 +47,7 @@ Drei Videos pro Tag, jeden Tag (07:00 / 11:30 / 17:30), am Wochenende mit Schwer
 
 ### Visuelle Methodenbibliothek
 - Leuchtende Sternenhimmel-Lichtsäulen, Hellmodus-Illumination, Zwei-Städte-Vorlagen, Mehrstädte-Rennen, Lichtsäulen-Karten, Remotion-Eventeffekte, animierte Karten-Zooms, reines Code-Strichmännchen-Whiteboard und langsame ostasiatische Szenen mit Negativraum.
-- **33 Stil-Karten**: Ostasiatisch, Kinder-Heilung, Roman-Trailer, spielerische Stile und mehr, themenbezogen empfohlen; Erstnutzung immer per Standbild validiert.
+- **37 Stil-Karten**: Ostasiatisch, Kinder-Heilung, Roman-Trailer, spielerische Stile und mehr, themenbezogen empfohlen; Erstnutzung immer per Standbild validiert.
 - China-Karten enthalten immer Taiwan und Hainan; Wahrzeichen müssen echt und erkennbar sein — KI-erfundene Wahrzeichen sind verboten.
 
 ### Sprache & Musik

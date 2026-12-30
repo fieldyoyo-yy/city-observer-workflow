@@ -7,7 +7,7 @@
 **City Insight （城市观察）** is a data-driven short-video channel about Chinese cities. Its one-line positioning: **Where exactly do Hefei and Anhui rank — and how far behind are they?** Using official statistics, like-for-like comparisons and verifiable gap accounting, it turns city rankings into short videos that anyone can understand, take a side on, and save for later.
 
 - 7,000 Douyin followers, 1,100+ videos, 87,000+ total likes
-- A self-built city & industry database of 3,217 rows (CSV / SQLite / JSON)
+- A self-built city & industry database of 3,300+ rows (CSV / SQLite / JSON)
 - Brand animation *One Line Across China*: hand-painted in an East Asian style, travelling across the country and ending back in Hefei
 
 The creator, You Ge （悠哥）, is a Hefei native with a pharmacy background who spent years in pharmaceutical sales before switching to media in midlife. "The first half of life: watching the bustle of the world. The second half: watching cities grow."
@@ -41,13 +41,13 @@ Three videos a day, every day (07:00 / 11:30 / 17:30), with weekends focused on 
 ## Features
 
 ### Data & topics
-- **City & industry database** — 3,217 rows of city and industry indicators; check the database before making a video, verify and ingest new data before use; preliminary figures are replaced by revisions, conflicting criteria flagged in red.
+- **City & industry database** — 3,300+ rows of city and industry indicators; check the database before making a video, verify and ingest new data before use; preliminary figures are replaced by revisions, conflicting criteria flagged in red.
 - **Topic screening** — every topic made or rejected is archived and screened before recommendation; substantive duplicates are removed.
 - **Red line** — city/regional macro and industry aggregates only; no individual company finances or negative stories.
 
 ### Visual method library
 - Glowing starfield light pillars, light-mode illumination, two-city templates, multi-city races, light-pillar maps, Remotion event effects, animated map push-ins, pure-code stick-figure whiteboard, and slow East Asian ink-style scenes with negative space.
-- **33 style cards** — East Asian, children's healing, novel trailers, playful styles and more, recommended by topic; first use always validated with a still frame.
+- **37 style cards** — East Asian, children's healing, novel trailers, playful styles and more, recommended by topic; first use always validated with a still frame.
 - China maps always include Taiwan and Hainan; landmarks must be real and recognisable — AI-invented landmarks are banned.
 
 ### Voice & music
@@ -63,6 +63,14 @@ Three videos a day, every day (07:00 / 11:30 / 17:30), with weekends focused on 
 ### Comparison storytelling
 - Two-city comparisons show a multi-dimension win/loss ledger, wins and losses both on screen; long-run comparisons span at least 15 years for population and 10–15 years for income, never just first vs. last year.
 - Change topics tell the full chain: how it was → the change itself → what it brought → a horizontal reference.
+
+### Current process sync (2026-12-30)
+- 3 posts daily (07:00 / 11:30 / 17:30, weekends included); industry ledger + multi-city matchups ~70%, rankings/fun ≤30%; multi-city fields by default, opponents rotate.
+- A 100-topic pick pool is kept full; hooks use three non-repeating layers (cover number / title question / first screen); newest data period is mandatory, otherwise the year is stated; own database is queried first with a checklist.
+- Voice tier A: sentence-by-sentence cloned narration, transcript-checked head trimming, strong denoising, 1.25x tempo, subtitles aligned per sentence, check report attached. Covers: real landmarks, semi-transparent navy band, gold big number, complete scenery, dual 9:16 + 3:4.
+- Six animation techniques enter city data videos: semantic subtitle breaks, loudness measurement, 3-second hook review, 2.5-second stillness rule, 9 narration patterns, on-screen source citations. Asset IDs, still-first and style cards stay on the narrative line.
+- Delivery gates: script checks, reconciliation, visual/audio inspection, independent verification; publish packs carry check output; every correction becomes a new check the same round.
+- Novel toolchain: market scan and structure teardown before writing, staged writing, import/cover/publish-pack after; five-gate chapter review and triple review are never replaced.
 
 ## Sites
 
